@@ -12,10 +12,10 @@ rust-version = "1.80.0"
 
 [workspace.dependencies]
 # Workspace member crates
-rust-mcp-transport = { version = "0.8.0", path = "crates/rust-mcp-transport", default-features = false }
-rust-mcp-sdk = { path = "crates/rust-mcp-sdk", default-features = false }
-rust-mcp-macros = { version = "0.8.1", path = "crates/rust-mcp-macros", default-features = false }
-rust-mcp-extra = { version="0.1.0", path = "crates/rust-mcp-extra", default-features = false }
+rust-mcp-transport = { version = "0.8.0", path = "crates/rust-mcp-transport", default-features = false, package = "bias-rust-mcp-transport" }
+rust-mcp-sdk = { path = "crates/rust-mcp-sdk", default-features = false, package = "bias-rust-mcp-sdk" }
+rust-mcp-macros = { version = "0.8.1", path = "crates/rust-mcp-macros", default-features = false, package = "bias-rust-mcp-macros" }
+rust-mcp-extra = { version="0.1.0", path = "crates/rust-mcp-extra", default-features = false, package = "bias-rust-mcp-extras" }
 
 # External crates
 rust-mcp-schema = { version="0.9",  default-features = false }

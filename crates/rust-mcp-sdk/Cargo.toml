@@ -1,11 +1,11 @@
 [package]
-name = "rust-mcp-sdk"
+name = "bias-rust-mcp-sdk"
 version = "0.8.3"
 authors = ["Ali Hashemi"]
 categories = ["data-structures", "parser-implementations", "parsing"]
 description = "An asynchronous SDK and framework for building MCP-Servers and MCP-Clients, leveraging the rust-mcp-schema for type safe MCP Schema Objects."
-repository = "https://github.com/rust-mcp-stack/rust-mcp-sdk"
-documentation = "https://docs.rs/rust-mcp-sdk"
+repository = "https://github.com/binarly-io/bias-rust-mcp-sdk"
+documentation = "https://docs.rs/bias-rust-mcp-sdk"
 keywords = ["rust-mcp-stack", "model", "context", "protocol", "sdk"]
 license = "MIT"
 edition = "2021"
@@ -53,7 +53,7 @@ wiremock = "0.5"
 tempfile = "3.23.0"
 colored = "3.0.0"
 tokio = { workspace=true, features = ["full", "test-util"] }
-mcp-extra={path="../rust-mcp-extra", package = "rust-mcp-extra"}
+mcp-extra={path="../rust-mcp-extra", package = "bias-rust-mcp-extra"}
 tracing-subscriber = { workspace = true, features = [
     "env-filter",
     "std",

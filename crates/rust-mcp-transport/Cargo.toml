@@ -1,11 +1,11 @@
 [package]
-name = "rust-mcp-transport"
+name = "bias-rust-mcp-transport"
 version = "0.8.0"
 authors = ["Ali Hashemi"]
 categories = ["data-structures"]
 description = "Transport implementations for the MCP (Model Context Protocol) within the rust-mcp-sdk ecosystem, enabling asynchronous data exchange and efficient message handling between MCP clients and servers."
-repository = "https://github.com/rust-mcp-stack/rust-mcp-sdk"
-documentation = "https://docs.rs/rust-mcp-transport"
+repository = "https://github.com/binarly-io/bias-rust-mcp-sdk"
+documentation = "https://docs.rs/bias-rust-mcp-transport"
 keywords = ["rust-mcp-stack", "model", "context", "protocol", "sdk"]
 license = "MIT"
 edition = "2021"
@@ -14,7 +14,7 @@ exclude = ["assets/"]
 
 [dependencies]
 
-rust-mcp-schema = { workspace = true, default-features = false , features=["latest","schema_utils"]}
+rust-mcp-schema = { workspace = true, default-features = false , features=["latest","schema_utils"] }
 
 async-trait = { workspace = true }
 futures = { workspace = true }
